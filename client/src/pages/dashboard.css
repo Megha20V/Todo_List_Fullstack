@@ -1,0 +1,88 @@
+.dashboard{
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+    color: white;
+    text-shadow: 2px 2px 2px rgb(224, 53, 53);
+}
+
+.dash_main{
+    background: rgba(255, 255, 255, 0.2); /* Light glass effect */
+    height: auto; 
+    width: auto; 
+    box-shadow: 5px 5px 5px 5px rgb(0 0 0 / 20%); 
+    border-radius: 30px;
+    padding: 20px;
+}
+
+
+.dashboard {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.input_div{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap:30px;
+  margin: 20px;
+}
+.input_div input{
+    width: 300px;
+}
+
+ul{
+  list-style-type: none;
+}
+
+.tasks{
+  display: flex;
+  flex-direction: column;       /* stack children vertically */
+  align-items: stretch;        /* stretch children to full width */
+  width: 500px;                  /* take full parent width */
+  padding: 10px;
+  justify-content: left;
+}
+
+
+.list_div{
+  background: rgba(100, 15, 40, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 400px;                 /* THIS is the key */
+  height: 35px;
+  padding: 10px;
+  margin: 5px 0;
+  font-size: 25px;
+  border-radius: 10px;
+  gap: 20px;
+}
+
+
+.list_button button{
+  width: 70px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.list_button{
+  display: flex;
+  gap: 20px;
+  justify-content: right;
+  align-items: right;
+}
